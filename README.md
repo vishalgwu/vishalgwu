@@ -17,7 +17,7 @@
 <a href="https://portfolio-vi-sigma.vercel.app"><img src="assets/portfolio-vi.svg" alt="Portfolio VI, now playing: a sunset-and-neon, game-world portfolio where every project is a mission" width="100%"></a>
 
 **🌴 Plot twist: my portfolio has a GTA 6 edition.**
-Scroll through a Vice City sunset, pick from 35 missions, explore five districts on the map and clear the story mode (a.k.a. my résumé). Watch the radar, chase the wanted stars, and hit *Watch trailer*.
+Scroll through a Vice City sunset, pick from 36 missions, explore five districts on the map and clear the story mode (a.k.a. my résumé). Watch the radar, chase the wanted stars, and hit *Watch trailer*.
 **[▶ Press start → portfolio-vi-sigma.vercel.app](https://portfolio-vi-sigma.vercel.app)**
 <sub>Fan-made homage drawn entirely in code. Not affiliated with Rockstar Games or Take-Two Interactive. Prefer the calm, channel-style version? [It's here](https://vishalgwu.github.io/vishal-portfolio/).</sub>
 
@@ -42,7 +42,7 @@ Outside of work I build and publish agent systems, evaluation harnesses and LLM 
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
 </p>
 
-**See everything in one place:** [my portfolio](https://vishalgwu.github.io/vishal-portfolio/) is built like a channel, with each of the 35 projects as a watchable walkthrough (architecture, metrics, challenges). Source: [vishalgwu/vishal-portfolio](https://github.com/vishalgwu/vishal-portfolio).
+**See everything in one place:** [my portfolio](https://vishalgwu.github.io/vishal-portfolio/) is built like a channel, with each of the 36 projects as a watchable walkthrough (architecture, metrics, challenges). Source: [vishalgwu/vishal-portfolio](https://github.com/vishalgwu/vishal-portfolio).
 
 ## Experience
 
@@ -85,6 +85,9 @@ Outside of work I build and publish agent systems, evaluation harnesses and LLM 
 |---|---|---|
 | [**Tento Resident OS**](https://github.com/vishalgwu/tento-agents) | Deployed GenAI maintenance platform: Next.js, FastAPI, GPT-4.1-mini, LangGraph, Supabase, Upstash | Four role workspaces, tenant-scoped policy retrieval, durable jobs, 339 passing Python tests · [**live app**](https://tento-resident-os.vercel.app/) |
 | [**HR Agentic RAG Copilot**](https://github.com/vishalgwu/Enterprise-HR-Policy-And-Employee-Support-Agentic-Rag-Copilot) | Production agentic RAG: 11-node LangGraph agent, supervisor-worker team, hybrid retrieval, guardrails, approval queue, cost model | 21/21 routing and grading decisions, 652 offline tests, zero lint findings, works with no API keys · [**live demo**](https://hr-policy-copilot.vercel.app) |
+| [**RoastCast**](https://github.com/vishalgwu/Nofilter) | Live AI comedian for gamers: hears the moment and roasts it in character voices with layered sound. Node, Deepgram, gpt-4.1-mini, ElevenLabs, Web Audio | First roasted word in 1.17 s median (0.84 s quick mode), 149 tests, one runtime dependency, budget-protected public demo · [**live demo**](https://nofilter-5gsz.onrender.com/) |
+| [**FabricOps**](https://github.com/vishalgwu/FabricOps-AI-Infrastructure-Mission-Control) | AI incident investigator for GPU infrastructure that checks every gpt-4.1 claim against evidence, or abstains. Real Microsoft Philly and Alibaba GPU traces | Validator blocked 7 of 11 live gpt-4.1 answers; 29/29 safeguard cases; 616 tests · [**live demo**](https://fabric-ops-ai-infrastructure-missio.vercel.app/) |
+| [**StoryFlow**](https://github.com/vishalgwu/StoryFlow) | Explainable fiction studio: branching drafts, evidence-backed story memory, approval-only OpenAI writing | 75 Node tests, 56 browser scenarios, 30 evaluation cases · v0.8.0 · [**live app**](https://storyflow-virid.vercel.app/) |
 | [**Story Steer Studio**](https://github.com/vishalgwu/story-steer-studio) | Real-time AI storytelling workspace where you steer the story with text-anchored controls and a movable story cursor | Five model engines (in-browser WebGPU needs no API key, Hugging Face, Ollama, OpenAI-compatible, offline), five steering dials · [**live app**](https://story-steer-studio-visha.vishalfulsundar2024.chatgpt.site/) |
 | [**AI Engineering Roadmap 2026**](https://github.com/vishalgwu/ultimate-ai-engineering-roadmap-2026) | Code-first guide to production AI engineering, delivered as a reading app | 19 chapters, 187 sections, audit with 0 issues · [live site](https://ai-engineering-roadmap-2026-omega.vercel.app) |
 | [**LLMOps Interview Prep**](https://github.com/vishalgwu/llmops-interview-preparation) | Serving, guardrails, observability and evaluation curriculum | 20 modules, 142 episodes · [live site](https://llmops-interview-preparation.vercel.app) |
@@ -96,11 +99,9 @@ Outside of work I build and publish agent systems, evaluation harnesses and LLM 
 
 | Project | What it is | Proof (from each repo) |
 |---|---|---|
-| [**FabricOps**](https://github.com/vishalgwu/FabricOps-AI-Infrastructure-Mission-Control) | AI incident copilot that validates every model claim against evidence, or abstains. Synthetic data, local demo | 441 backend tests; 29/29 safeguard eval cases pass (small synthetic counts, not an accuracy claim); stale-data cases abstain before any model call |
 | [**KV-Cache Pressure Benchmarks**](https://github.com/vishalgwu/kv-cache-benchmarks) | Reproducible study of how context length and concurrency stress LLM inference memory, TTFT and throughput | *In progress.* 28 KiB/token estimate matches vLLM's reported cache; 1K to 32K context sweep on a T4 with 0 failures; findings still pending |
 | [**GuardMem AI**](https://github.com/vishalgwu/HGEM) | Memory governance gateway for long-running LLM agents | MCP + REST, Postgres RLS, hash-chained audit log · *in active build* |
 | [**Latent Instability Diagnostics**](https://github.com/vishalgwu/Latent-Instability-Diagnostics-LID) | Flags LLM hallucinations a token before they are emitted | 0.71 AUROC on TruthfulQA at 15-20% overhead |
-| [**StoryFlow**](https://github.com/vishalgwu/StoryFlow) | Explainable narrative studio with branch-aware, evidence-backed story memory | 64 Node tests, 46 browser scenarios, 30 evaluation cases · v0.6.0 local preview |
 | [**Fashion Image Captioner**](https://github.com/vishalgwu/Image_caption_generator) | 48M-parameter CNN-Transformer vs Qwen2-VL and BLIP-2 | 0.82 CIDEr; p95 latency down 41% with vLLM |
 | [**WillDocs RAG**](https://github.com/vishalgwu/Will_Docs) | Streaming PDF chat on LlamaIndex, Qdrant and FastAPI | recall@5 from 71% to 84% with hybrid search and reranking |
 
