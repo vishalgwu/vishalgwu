@@ -6,7 +6,6 @@
 <a href="https://www.linkedin.com/in/vishalfulsundar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:vishalfulsundar2026@gmail.com"><img src="https://img.shields.io/badge/Email-5E6670?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/vishalgwu/vishalgwu/blob/main/Vishal_Fulsundar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-5E6670?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
-<a href="https://portfolio-vi-sigma.vercel.app"><img src="https://img.shields.io/badge/Portfolio%20VI-FF2E93?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio VI"></a>
 
 <br><br>
 
@@ -66,7 +65,7 @@ Outside of work I build and publish agent systems, evaluation harnesses and LLM 
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
 </p>
 
-**See everything in one place:** [my portfolio](https://vishalgwu.github.io/vishal-portfolio/) is built like a channel, with each of the 36 projects as a watchable walkthrough (architecture, metrics, challenges). Source: [vishalgwu/vishal-portfolio](https://github.com/vishalgwu/vishal-portfolio).
+**See everything in one place:** [my portfolio](https://vishalgwu.github.io/vishal-portfolio/) maps my work as a star chart, where each of the 36 projects is a star that opens to its architecture, metrics and challenges. Source: [vishalgwu/vishal-portfolio](https://github.com/vishalgwu/vishal-portfolio).
 
 ## Experience
 
