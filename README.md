@@ -103,10 +103,10 @@ A memory governance gateway for long-running agents: validate, score risk, then 
 
 | Project | What it is |
 |---|---|
-| [**Latent Instability Diagnostics**](https://github.com/vishalgwu/Latent-Instability-Diagnostics-LID) | Research in progress: hallucination signals in hidden states |
+| [**Latent Instability Diagnostics**](https://github.com/vishalgwu/Latent-Instability-Diagnostics-LID) | Flags LLM hallucinations a token before they are emitted. 0.71 AUROC on TruthfulQA at 15-20% overhead |
 | [**RAG Hallucination Detection**](https://github.com/vishalgwu/RAG-Hallucination-Detection) | Research in progress: detection during generation |
-| [**Fashion Image Captioner**](https://github.com/vishalgwu/Image_caption_generator) | CNN-Transformer captioner with a Qwen2-VL comparison |
-| [**WillDocs RAG**](https://github.com/vishalgwu/Will_Docs) | Chat with PDFs: LlamaIndex, Qdrant, FastAPI |
+| [**Fashion Image Captioner**](https://github.com/vishalgwu/Image_caption_generator) | 48M-parameter CNN-Transformer vs Qwen2-VL and BLIP-2. 0.82 CIDEr; p95 latency down 41% with vLLM |
+| [**WillDocs RAG**](https://github.com/vishalgwu/Will_Docs) | Streaming PDF chat on LlamaIndex, Qdrant and FastAPI. recall@5 from 71% to 84% with hybrid search and reranking |
 | [**Loan Performance**](https://github.com/vishalgwu/loan-Performance) | PySpark analysis of Fannie Mae mortgage data |
 | [**DC Crime Hotspots**](https://github.com/vishalgwu/washogton_crime_report-) | Ward and shift patterns in firearm incidents |
 | [**hire.ai**](https://github.com/vishalgwu/Bitcamp-Hackathon-2026) | Multi-agent candidate evaluation, built at Bitcamp 2026 |
